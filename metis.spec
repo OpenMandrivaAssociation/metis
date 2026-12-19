@@ -61,11 +61,11 @@ Header and library files of Metis.
 
 %prep
 %setup -q
-%patch0 -p0
+%patch 0 -p0
 
-%patch2 -p1 -b .bits~
+%patch 2 -p1 -b .bits~
 
-%patch5 -p1 -b .pcreposix~
+%patch 5 -p1 -b .pcreposix~
 
 %build
 %global optflags %{optflags} -O3
